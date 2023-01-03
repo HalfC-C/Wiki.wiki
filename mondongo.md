@@ -62,7 +62,7 @@ Usamos Bootstrap en el curso pasado, en _Web project_
 # Funcionalidades
 
 <a name="item13"></a>
-# NACISMO DE BOOTsTRAP
+# NAZISMO DE BOOTsTRAP
 
 <a name="item14"></a>
 # Instalación y uso
