@@ -29,8 +29,12 @@ Bootstrap, herramienta creada por nazis de tweeter y el gran aliado de los noobs
 
 ***
 
-Bootstrap es una herramienta con la que ya hemos tenido algo de contacto, tanto dentro como fuera de clase. Concretamente, conocimos Bootstrap el curso pasado en la asignatura _Web project_ y la mención de _Ing. del Software_. Como novatos que éramos en ese momento, Bootstrap nos fue de gran ayuda, ya que sin tener muchos conocimientos de HTML+CSS podíamos llegar a hacer diseños realmente agradables, simplemente con los ejemplos prediseñados que ofrece la herramienta, por lo que nos sentíamos bastante agusto.
-No obstante, en ciertos momentos nos resultaba bastante molesto, ya que si queríamos un diseño más personal, teníamos que hacer bastantes modificaciones y arreglos. Hoy en día con la experiencia que tenemos, hemos aprendido que en estas situaciones vale más la pena hacerlo "a mano" sabiendo qué quieres, que no coger algo ya hecho y adaptarlo constantemente. No olvidemos que esto siempre depende del grado de complejidad de lo que deseemos crear.
+Bootstrap es una herramienta con la que ya hemos tenido algo de contacto, tanto dentro como fuera de clase. Concretamente, conocimos Bootstrap el curso pasado en la asignatura _Web project_ y la mención de _Ing. del Software_. 
+
+Como novatos que éramos en ese momento, Bootstrap nos fue de gran ayuda, ya que sin tener muchos conocimientos de HTML+CSS podíamos llegar a hacer diseños realmente agradables, simplemente con los ejemplos prediseñados que ofrece la herramienta, por lo que nos sentíamos bastante agusto.
+No obstante, en ciertos momentos nos resultaba bastante molesto, ya que si queríamos un diseño más personal, teníamos que hacer bastantes modificaciones y arreglos. 
+
+Hoy en día con la experiencia que tenemos, hemos aprendido que en estas situaciones vale más la pena hacerlo "a mano" sabiendo qué quieres, que no coger algo ya hecho y adaptarlo constantemente. No olvidemos que esto siempre depende del grado de complejidad de lo que deseemos crear.
 
 <a name="item3"></a>
 # 3. ¿Quiénes usan Bootstrap?
