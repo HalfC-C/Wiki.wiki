@@ -63,6 +63,14 @@ Usamos Bootstrap en el curso pasado, en _Web project_
 
 <a name="item13"></a>
 # NAZIsMO DE BOOTsTRAP
+Una pequeña curiosidad que nos ha llamado la atención es que Bootstrap, como muchas otras marcas, tiene una guía de como usar su logo y su nombre. 
+
+Lo que nos ha sorprendido de esto, es que quiere desvincular su imagen, completamente, de la de Twitter. Así pues, no quiere que se asocie el pájaro de Twitter con el propio Bootstrap.
+
+Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B la única en mayúscula (en ningún caso la S) y siendo "B" la abreviación aceptada. Obviamente, vuelve a dejar claro que no quiere que se ponga Twitter delante.
+
+![image](https://user-images.githubusercontent.com/79216359/210402391-56cdd73a-a4c8-4e95-b786-c5b243ff7f5e.png)
+
 
 <a name="item14"></a>
 # Instalación y uso
