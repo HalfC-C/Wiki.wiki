@@ -1,6 +1,10 @@
 # Índice
 
 # Introducción
+
+***
+
+
 # ¿Experiencia previa?
 # ¿Quiénes usan Bootstrap?
 # Autor y compañía
