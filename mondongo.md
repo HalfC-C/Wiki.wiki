@@ -7,7 +7,7 @@
 * [6. Fechas de lanzamiento](#item6)
 * [7. Repositorio + documentación + wiki + versión web](#item7)
 * [8. Licencia](#item8)
-* [9.Mecanismos de comunicación](#item9)
+* [9. Mecanismos de comunicación](#item9)
 * [10. Financiación y organización](#item10)
 * [11. Lenguaje](#item11)
 * [12. Funcionalidades](#item12)
@@ -18,51 +18,51 @@
 
 
 <a name="item1"></a>
-# Introducción
+# 1. Introducción
 
 ***
 
 Bootstrap, herramienta creada por nazis de tweeter y el gran aliado de los noobs en frontend.
 
 <a name="item2"></a>
-# ¿Experiencia previa?
+# 2. ¿Experiencia previa?
 
 ***
 
 Usamos Bootstrap en el curso pasado, en _Web project_ 
 
 <a name="item3"></a>
-# ¿Quiénes usan Bootstrap?
+# 3. ¿Quiénes usan Bootstrap?
 
 <a name="item4"></a>
-# Autor y compañía
+# 4. Autor y compañía
 
 <a name="item5"></a>
-# Historia
+# 5. Historia
 
 <a name="item6"></a>
-# Fechas de lanzamiento
+# 6. Fechas de lanzamiento
 
 <a name="item7"></a>
-# Repositorio + documentación + wiki + versión web
+# 7. Repositorio + documentación + wiki + versión web
 
 <a name="item8"></a>
-# Licencia
+# 8. Licencia
 
 <a name="item9"></a>
-# Mecanismos de comunicación
+# 9. Mecanismos de comunicación
 
 <a name="item10"></a>
-# Financiación y organización
+# 10. Financiación y organización
 
 <a name="item11"></a>
-# Lenguaje
+# 11. Lenguaje
 
 <a name="item12"></a>
-# Funcionalidades
+# 12. Funcionalidades
 
 <a name="item13"></a>
-# NAZIsMO DE BOOTsTRAP
+# 13. NAZIsMO DE BOOTsTRAP
 Una pequeña curiosidad que nos ha llamado la atención es que Bootstrap, como muchas otras marcas, tiene una guía de como usar su logo y su nombre. 
 
 Lo que nos ha sorprendido de esto, es que quiere desvincular su imagen, completamente, de la de Twitter. Así pues, no quiere que se asocie el pájaro de Twitter con el propio Bootstrap.
@@ -73,11 +73,11 @@ Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B
 
 
 <a name="item14"></a>
-# Instalación y uso
+# 14. Instalación y uso
 
 <a name="item15"></a>
-# Conclusión
+# 15. Conclusión
 
 <a name="item16"></a>
-# Webgrafía (enlaces de interés)
+# 16. Webgrafía (enlaces de interés)
 
