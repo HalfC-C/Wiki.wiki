@@ -4,8 +4,14 @@
 
 ***
 
+Bootstrap, herramienta creada por nazis de tweeter y el gran aliado de los noobs en frontend.
 
 # ¿Experiencia previa?
+
+***
+
+Usamos Bootstrap en el curso pasado, en _Web project_ 
+
 # ¿Quiénes usan Bootstrap?
 # Autor y compañía
 # Historia
