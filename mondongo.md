@@ -42,10 +42,8 @@ Hoy en día con la experiencia que tenemos, hemos aprendido que en estas situaci
 Para usar Bootstrap simplemente necesitamos copiar el código que nos ofrece en la web en creación, por lo que cualquier página podría usar esta herramienta. 
 
 A continuación, podemos ver un pequeño resumen de quiénes son las empresas/webs más conocidas que usan Bootstrap:
+
 ![QuienesUsanBootstrap](https://user-images.githubusercontent.com/79216557/210644450-4863d613-41be-4faf-8099-83899a077af0.png)
-
-
-
 
 <a name="item4"></a>
 # 4. Autor y compañía
@@ -61,6 +59,8 @@ A continuación, podemos ver un pequeño resumen de quiénes son las empresas/we
 
 <a name="item8"></a>
 # 8. Licencia
+
+En cuanto a la licencia, en la propia documentación de Bootstrap tenemos disponible el apartado [license](https://getbootstrap.com/docs/4.0/about/license/) que habla sobre cuál se aplica. Concretamente, se trata de la licencia MIT para el código. En lo que respecta a la documentación, se rige bajo [Creative Commons BY 3.0](https://creativecommons.org/licenses/by/3.0/). 
 
 <a name="item9"></a>
 # 9. Mecanismos de comunicación
