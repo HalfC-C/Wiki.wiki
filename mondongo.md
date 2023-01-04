@@ -42,6 +42,10 @@ Hoy en día con la experiencia que tenemos, hemos aprendido que en estas situaci
 Para usar Bootstrap simplemente necesitamos copiar el código que nos ofrece en la web en creación, por lo que cualquier página podría usar esta herramienta. 
 
 A continuación, podemos ver un pequeño resumen de quiénes son las empresas/webs más conocidas que usan Bootstrap:
+![QuienesUsanBootstrap](https://user-images.githubusercontent.com/79216557/210644450-4863d613-41be-4faf-8099-83899a077af0.png)
+
+
+
 
 <a name="item4"></a>
 # 4. Autor y compañía
