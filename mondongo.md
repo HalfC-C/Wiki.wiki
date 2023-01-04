@@ -43,8 +43,6 @@ Para usar Bootstrap simplemente necesitamos copiar el código que nos ofrece en 
 
 A continuación, podemos ver un pequeño resumen de quiénes son las empresas/webs más conocidas que usan Bootstrap:
 
-![QuienesUsanBootstrap](https://user-images.githubusercontent.com/79216557/210628474-3642af45-a66e-4daa-882b-ed9f57c30f84.png)
-
 <a name="item4"></a>
 # 4. Autor y compañía
 
