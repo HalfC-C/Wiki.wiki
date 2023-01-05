@@ -77,7 +77,10 @@ En la propia documentación podemos encontrar múltiples vias a través de las c
 <a name="item10"></a>
 # 10. Financiación y organización
 
+El proyecto Bootstrap pertenece a la categoría _Donationware_, ya que hemos podido 
+
 [patrocinios](https://github.com/sponsors/twbs)
+
 [mas patrocinios / donaciones](https://opencollective.com/bootstrap)
 
 <a name="item11"></a>
@@ -101,7 +104,9 @@ Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B
 
 ![image](https://user-images.githubusercontent.com/79216359/210402391-56cdd73a-a4c8-4e95-b786-c5b243ff7f5e.png)
 
-
+(no te olvides poner hablar de mariconadas de estas)
+[sourceforge](https://sourceforge.net/projects/bootstrap.mirror/)
+[capterra](https://www.capterra.com/p/232887/Bootstrap/#features)
 
 <a name="item14"></a>
 # 14. Instalación y uso
