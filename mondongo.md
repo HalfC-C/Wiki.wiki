@@ -76,6 +76,9 @@ En la propia documentación podemos encontrar múltiples vias a través de las c
 <a name="item10"></a>
 # 10. Financiación y organización
 
+[patrocinios](https://github.com/sponsors/twbs)
+[mas patrocinios / donaciones](https://opencollective.com/bootstrap)
+
 <a name="item11"></a>
 # 11. Lenguaje
 
@@ -99,6 +102,12 @@ Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B
 
 <a name="item14"></a>
 # 14. Instalación y uso
+
+[instalar](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+1. tener nuestro html
+2. añadir el link a js y css
+3. robar de la docu
+4. enjoy
 
 <a name="item15"></a>
 # 15. Conclusión
