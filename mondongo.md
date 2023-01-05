@@ -111,11 +111,17 @@ Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B
 4. enjoy
 
 <a name="item15"></a>
-# 14. Parte extra
+# 15. Parte extra
+
+Tema de los datos abiertos
+* La propuesta está guapa porque hay cientos de datos con sentido, reales y abiertos
+* Permite tener sets de datos para estudiar  y trabajar comodamente
+* Apoyo a la comunidad libre
+* Moar paja
 
 <a name="item16"></a>
-# 15. Conclusión
+# 16. Conclusión
 
 <a name="item17"></a>
-# 16. Webgrafía (enlaces de interés)
+# 17. Webgrafía (enlaces de interés)
 
