@@ -11,7 +11,7 @@
 * [10. Financiación y organización](#item10)
 * [11. Lenguaje](#item11)
 * [12. Funcionalidades](#item12)
-* [13. NACISMO DE BOOTsTRAP](#item13)
+* [13. Curiosidades de Bootstrap](#item13)
 * [14. Instalación y uso](#item14)
 * [15. Parte extra](#item15)
 * [16. Conclusión](#item15)
@@ -91,7 +91,8 @@ Los lenguajes predominantes, tal y como podemos observar en el repositorio en Gi
 # 12. Funcionalidades
 
 <a name="item13"></a>
-# 13. NAZIsMO DE BOOTsTRAP
+# 13. Curiosidades de Bootstrap
+
 Una pequeña curiosidad que nos ha llamado la atención es que Bootstrap, como muchas otras marcas, tiene una guía de como usar su logo y su nombre. 
 
 Lo que nos ha sorprendido de esto, es que quiere desvincular su imagen, completamente, de la de Twitter. Así pues, no quiere que se asocie el pájaro de Twitter con el propio Bootstrap.
@@ -99,6 +100,7 @@ Lo que nos ha sorprendido de esto, es que quiere desvincular su imagen, completa
 Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B la única en mayúscula (en ningún caso la S) y siendo "B" la abreviación aceptada. Obviamente, vuelve a dejar claro que no quiere que se ponga Twitter delante.
 
 ![image](https://user-images.githubusercontent.com/79216359/210402391-56cdd73a-a4c8-4e95-b786-c5b243ff7f5e.png)
+
 
 
 <a name="item14"></a>
