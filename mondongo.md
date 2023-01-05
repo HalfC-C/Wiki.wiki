@@ -20,10 +20,9 @@
 
 <a name="item1"></a>
 # 1. Introducción
-
-***
-
 Bootstrap, herramienta creada por nazis de tweeter y el gran aliado de los noobs en frontend.
+
+Bootstrap es un marco de diseño (framework) de código abierto para facilitar el diseño y desarrollo de sitios web y aplicaciones móviles. Ofrece una amplia variedad de plantillas de diseño predefinidas, grillas de diseño, estilos de texto y tipografía, componentes de interfaz de usuario y estilos de formulario para ayudar a los desarrolladores a crear diseños consistentes y responsivos para diferentes tamaños de pantalla. Desde su lanzamiento Bootstrap ha sido ampliamente utilizado por desarrolladores web y ha sido adoptado por muchas empresas y organizaciones como base para sus proyectos de diseño web.
 
 <a name="item2"></a>
 # 2. ¿Experiencia previa?
@@ -48,17 +47,65 @@ A continuación, podemos ver un pequeño resumen de quiénes son las empresas/we
 
 <a name="item4"></a>
 # 4. Autor y compañía
+Bootstrap fue creado por un equipo de diseñadores y desarrolladores de Twitter, liderados por Mark Otto y Jacob Thornton. Aunque el equipo original que desarrolló Bootstrap fue relativamente pequeño, desde entonces, ha habido muchos otros desarrolladores y diseñadores que han contribuido al proyecto. Algunos de los principales autores y contribuyentes de Bootstrap incluyen:
+
+* Mark Otto
+* Jacob Thornton
+* Chris Rebert
+* Anna Debenham
+* Niall Fitzgerald
+* Joe Mancuso
+* Jason Garber
+* Matt Gaunt
+* Thomas Park
+* Ben Callahan
+
+Este es solo un pequeño grupo de los muchos autores y contribuyentes que han trabajado en Bootstrap a lo largo de los años. Hay muchas otras personas que han contribuido de diversas maneras al proyecto y han ayudado a hacerlo lo que es hoy en día.
 
 [contribuidores](https://github.com/twbs/bootstrap/graphs/contributors)
 
 <a name="item5"></a>
 # 5. Historia
 
+Bootstrap fue creado principalmente para facilitar la tarea de crear diseños consistentes y responsivos para diferentes tamaños de pantalla. En aquel entonces, muchos diseños web eran creados utilizando tablas y código JavaScript personalizado para lograr que se vieran bien en diferentes tamaños de pantalla, lo que podía ser muy tedioso y difícil de mantener.
+
+Mark Otto y Jacob Thornton, dos diseñadores de Twitter, decidieron crear Bootstrap como una manera de simplificar este proceso y hacer que fuera más fácil para los diseñadores y desarrolladores crear diseños consistentes y adaptables a diferentes tamaños de pantalla. Desde entonces, Bootstrap se ha convertido en uno de los marcos de diseño más populares y ampliamente utilizados en la industria, y ha sido adoptado por muchas empresas y organizaciones como base para sus proyectos de diseño web.
+
+Mark Otto y Jacob Thornton decidieron crear Bootstrap como una manera de simplificar este proceso y hacer que fuera más fácil para los diseñadores y desarrolladores crear diseños consistentes y adaptables a diferentes tamaños de pantalla. Para lograrlo, desarrollaron un sistema de grillas basado en columnas y filas que se podía utilizar para organizar el contenido de una página de manera lógica y estructurada. Además, incluyeron una serie de estilos de texto y tipografía predefinidos, componentes de interfaz de usuario y estilos de formulario para facilitar la creación de diseños atractivos y fáciles de usar.
+
+En 2011, el equipo lanzó la versión 1.0 de Bootstrap al público como código abierto bajo la licencia MIT. Actualmente, Bootstrap cuenta con una gran comunidad de desarrolladores y diseñadores que contribuyen al proyecto y lo mantienen actualizado.
+
 <a name="item6"></a>
 # 6. Fechas de lanzamiento
 
+Bootstrap ha tenido varios lanzamientos y acontecimientos importantes a lo largo de su historia. Algunos de los lanzamientos y acontecimientos más importantes incluyen:
+
+* 2011: Lanzamiento de la versión 1.0 de Bootstrap como código abierto bajo la licencia MIT.
+* 2012: Lanzamiento de la versión 2.0 de Bootstrap, que incluyó soporte para diseños responsivos y grillas fluidas.
+* 2013: Lanzamiento de la versión 3.0 de Bootstrap, que incluyó una nueva estructura de archivos y una serie de cambios en la apariencia y el diseño.
+* 2014: Lanzamiento de la versión 3.2 de Bootstrap, que incluyó mejoras en el rendimiento y la estabilidad.
+* 2015: Lanzamiento de la versión 4.0 de Bootstrap, que incluyó una nueva estructura de grillas, una mayor flexibilidad en los componentes de interfaz de usuario y una serie de cambios en la apariencia y el diseño.
+* 2016: Lanzamiento de la versión 4.1 de Bootstrap, que incluyó mejoras en la accesibilidad y la compatibilidad con dispositivos móviles.
+* 2017: Lanzamiento de la versión 4.2 de Bootstrap, que incluyó mejoras en el rendimiento y la estabilidad.
+* 2018: Lanzamiento de la versión 4.3 de Bootstrap, que incluyó mejoras en la accesibilidad y la compatibilidad con dispositivos móviles.
+* 2019: Lanzamiento de la versión 4.4 de Bootstrap, que incluyó mejoras en el rendimiento y la estabilidad.
+* 2020: Lanzamiento de la versión 5.0 de Bootstrap, que incluyó una nueva estructura de grillas, una mayor flexibilidad en los componentes de interfaz de usuario y una serie de cambios en la apariencia y el diseño.
+
+Bootstrap ha tenido muchos otros lanzamientos y acontecimientos importantes a lo largo de su historia, pero estos son algunos de los más destacados.
+
 <a name="item7"></a>
 # 7. Repositorio + documentación + wiki + versión web
+
+* El repositorio principal de Bootstrap se encuentra en GitHub en este enlace: https://github.com/twbs/bootstrap
+
+* La documentación oficial de Bootstrap se encuentra en el siguiente enlace: https://getbootstrap.com/docs/
+
+* Bootstrap también cuenta con una página de Wikipedia que proporciona información sobre el proyecto y su historia: https://es.wikipedia.org/wiki/Bootstrap_(framework)
+
+* Finalmente, Bootstrap también tiene una versión web que se puede utilizar para probar y experimentar con diferentes componentes y estilos sin tener que instalar nada en su ordenador: https://getbootstrap.com/docs/5.0/getting-started/introduction/
+
+En esta última, es donde se suele entrar para buscar el componente que te interesa añadir en el diseño de tu proyecto web y de donde sacas el código necesario para ello.
+
 
 <a name="item8"></a>
 # 8. Licencia
@@ -97,6 +144,19 @@ Los lenguajes predominantes, tal y como podemos observar en el repositorio en Gi
 <a name="item12"></a>
 # 12. Funcionalidades
 
+Algunas de las principales funcionalidades de Bootstrap incluyen:
+
+* Plantillas de diseño predefinidas: Bootstrap viene con una serie de plantillas de diseño predefinidas que se pueden utilizar para dar forma a la estructura y el diseño de un sitio web o aplicación móvil. Estas plantillas incluyen diseños para encabezados, pie de página, barras de navegación, formularios, botones y mucho más.
+
+* Grillas de diseño: Bootstrap utiliza un sistema de grillas para facilitar la creación de diseños responsivos que se adaptan a diferentes tamaños de pantalla. Las grillas de Bootstrap están divididas en filas y columnas, lo que permite colocar elementos en una página de manera organizada y estructurada.
+
+* Estilos de texto y tipografía: Bootstrap incluye una amplia variedad de estilos de texto y tipografía predefinidos que se pueden utilizar para dar formato al texto en un sitio web o aplicación móvil. Estos estilos incluyen diferentes tamaños y pesos de fuente, colores, alineaciones y mucho más.
+
+* Componentes de interfaz de usuario: Bootstrap incluye una serie de componentes de interfaz de usuario predefinidos, como menús desplegables, modales, carruseles de imágenes y más. Estos componentes se pueden utilizar para crear una interfaz de usuario atractiva y fácil de usar.
+
+* Estilos de formulario: Bootstrap incluye una amplia variedad de estilos predefinidos para formularios, como campos de texto, botones, casillas de verificación y mucho más. Estos estilos se pueden utilizar para crear formularios atractivos y fáciles de usar.
+
+
 <a name="item13"></a>
 # 13. Curiosidades de Bootstrap
 
@@ -132,6 +192,21 @@ Tema de los datos abiertos
 
 <a name="item16"></a>
 # 16. Conclusión
+
+Desde nuestra perspectiva, Bootstrap es un proyecto increíblemente valioso y ha tenido un gran impacto en el mundo del diseño y el desarrollo web. Ha proporcionado a los desarrolladores una manera fácil y rápida de crear diseños consistentes y adaptables a diferentes tamaños de pantalla, lo que ha ahorrado mucho tiempo y esfuerzo. Además, la comunidad de desarrolladores y diseñadores que contribuyen al proyecto es muy activa y colaborativa, lo que ha ayudado a mantener Bootstrap actualizado y relevante a lo largo de los años.
+
+En cuanto a la organización del proyecto, consideramos que Bootstrap tiene una política de contribución sólida y un proceso de toma de decisiones bien estructurado. También han desarrollado una serie de herramientas útiles para facilitar el trabajo en el proyecto y hacer que sea más accesible para la comunidad. En general, creemos que Bootstrap es un proyecto excepcional y ha hecho un gran trabajo al proporcionar a los desarrolladores un marco de diseño poderoso y fácil de usar.
+
+Por otro lado, no todo es genial en la herramienta. Pues también tiene algunos puntos negativos:
+
+* Puede ser demasiado restrictivo: Aunque Bootstrap proporciona una gran cantidad de componentes y estilos predefinidos, esto también puede ser una desventaja. Al utilizar Bootstrap, se puede sentir que se está limitado a utilizar solo lo que está disponible en el marco, en lugar de poder crear algo completamente único y original.
+
+* Puede ser difícil sobresalir de otros sitios web que utilizan Bootstrap: Debido a su popularidad, hay una gran cantidad de sitios web que utilizan Bootstrap. Esto puede hacer que sea difícil sobresalir y crear algo que se destaque visualmente en comparación con otros sitios que utilizan el mismo marco.
+
+* Puede ser difícil personalizar el diseño: Aunque Bootstrap es personalizable, esto también puede ser una desventaja. Puede requerir un conocimiento profundo de CSS y HTML para personalizar realmente el diseño de un sitio web utilizando Bootstrap. Esto puede ser un obstáculo para algunos desarrolladores que no tienen experiencia en estas áreas.
+
+* Puede ser demasiado pesado: Bootstrap incluye una gran cantidad de archivos CSS y JavaScript, lo que puede hacer que sea difícil implementar y puede afectar el rendimiento de un sitio web. Esto puede ser un problema especialmente si se utilizan solo algunos componentes del marco y no se utiliza todo el conjunto de herramientas.
+
 
 <a name="item17"></a>
 # 17. Webgrafía (enlaces de interés)
