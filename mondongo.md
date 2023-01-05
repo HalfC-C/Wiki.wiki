@@ -13,8 +13,9 @@
 * [12. Funcionalidades](#item12)
 * [13. NACISMO DE BOOTsTRAP](#item13)
 * [14. Instalación y uso](#item14)
-* [15. Conclusión](#item15)
-* [16. Webgrafía](#item16)
+* [15. Parte extra](#item15)
+* [16. Conclusión](#item15)
+* [17. Webgrafía](#item16)
 
 
 <a name="item1"></a>
@@ -110,8 +111,11 @@ Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B
 4. enjoy
 
 <a name="item15"></a>
-# 15. Conclusión
+# 14. Parte extra
 
 <a name="item16"></a>
+# 15. Conclusión
+
+<a name="item17"></a>
 # 16. Webgrafía (enlaces de interés)
 
