@@ -65,11 +65,23 @@ En cuanto a la licencia, en la propia documentación de Bootstrap tenemos dispon
 <a name="item9"></a>
 # 9. Mecanismos de comunicación
 
+En la propia documentación podemos encontrar múltiples vias a través de las cuales el equipo + usuarios pueden comunicarse. Entre ellas podemos encontrar:
+* [Blog oficial de Bootstrap](https://blog.getbootstrap.com/)
+* [Issues reportadas en el repositorio del proyecto](https://github.com/twbs/bootstrap/issues)
+* [Hilo de discusiones en el mismo repositorio](https://github.com/twbs/bootstrap/discussions)
+* [Perfil de Tweeter](https://twitter.com/getbootstrap)
+* [Cuenta en Open Collaborative](https://opencollective.com/bootstrap)
+* [Hilo de cuestiones en Stack Overflow](https://stackoverflow.com/questions/tagged/bootstrap-5)
+
 <a name="item10"></a>
 # 10. Financiación y organización
 
 <a name="item11"></a>
 # 11. Lenguaje
+
+Los lenguajes predominantes, tal y como podemos observar en el repositorio en Github, son principalmente JavaScript, HTML, Scala, SCSS y CSS, tal y como podemos observar en la siguiente imagen.
+
+![lenguajes](https://user-images.githubusercontent.com/79216557/210682331-2deebf2f-19aa-463a-9be9-668af05accdf.png)
 
 <a name="item12"></a>
 # 12. Funcionalidades
