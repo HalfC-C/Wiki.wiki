@@ -49,6 +49,8 @@ A continuación, podemos ver un pequeño resumen de quiénes son las empresas/we
 <a name="item4"></a>
 # 4. Autor y compañía
 
+[contribuidores](https://github.com/twbs/bootstrap/graphs/contributors)
+
 <a name="item5"></a>
 # 5. Historia
 
@@ -71,17 +73,19 @@ En la propia documentación podemos encontrar múltiples vias a través de las c
 * [Issues reportadas en el repositorio del proyecto](https://github.com/twbs/bootstrap/issues)
 * [Hilo de discusiones en el mismo repositorio](https://github.com/twbs/bootstrap/discussions)
 * [Perfil de Tweeter](https://twitter.com/getbootstrap)
-* [Cuenta en Open Collaborative](https://opencollective.com/bootstrap)
+* [Cuenta en Open Collective](https://opencollective.com/bootstrap)
 * [Hilo de cuestiones en Stack Overflow](https://stackoverflow.com/questions/tagged/bootstrap-5)
 
 <a name="item10"></a>
 # 10. Financiación y organización
 
-El proyecto Bootstrap pertenece a la categoría _Donationware_, ya que hemos podido 
+El proyecto Bootstrap pertenece a la categoría _Donationware_, ya que desde su web nos ofrecen un par de enlaces para poder hacer donaciones de forma totalmente voluntaria:
 
-[patrocinios](https://github.com/sponsors/twbs)
+* [A través de Github](https://github.com/sponsors/twbs)
+* [A través de Open Collective](https://opencollective.com/bootstrap)
 
-[mas patrocinios / donaciones](https://opencollective.com/bootstrap)
+Por otro lado, en cuanto a la organización del proyecto, empezó siendo un proyecto de código abierto desde el principio de los tiempos, con un pequeño grupo de desarrolladores como líderes en compañía del resto de la comunidad.
+Podría considerarse que empezó como un proyecto _Solo_ y ha evolucionado hasta ser un _Community_ project.
 
 <a name="item11"></a>
 # 11. Lenguaje
