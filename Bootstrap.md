@@ -197,5 +197,5 @@ Por otro lado, no todo es genial en la herramienta. Pues también tiene algunos 
 
 
 <a name="item16"></a>
-# 16. Webgrafía (enlaces de interés)
+# 16. Webgrafía
 
