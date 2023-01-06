@@ -20,7 +20,6 @@
 
 <a name="item1"></a>
 # 1. Introducción
-Bootstrap, herramienta creada por nazis de tweeter y el gran aliado de los noobs en frontend.
 
 Bootstrap es un marco de diseño (framework) de código abierto para facilitar el diseño y desarrollo de sitios web y aplicaciones móviles. Ofrece una amplia variedad de plantillas de diseño predefinidas, grillas de diseño, estilos de texto y tipografía, componentes de interfaz de usuario y estilos de formulario para ayudar a los desarrolladores a crear diseños consistentes y responsivos para diferentes tamaños de pantalla. Desde su lanzamiento Bootstrap ha sido ampliamente utilizado por desarrolladores web y ha sido adoptado por muchas empresas y organizaciones como base para sus proyectos de diseño web.
 
@@ -60,9 +59,8 @@ Bootstrap fue creado por un equipo de diseñadores y desarrolladores de Twitter,
 * Thomas Park
 * Ben Callahan
 
-Este es solo un pequeño grupo de los muchos autores y contribuyentes que han trabajado en Bootstrap a lo largo de los años. Hay muchas otras personas que han contribuido de diversas maneras al proyecto y han ayudado a hacerlo lo que es hoy en día.
+Este es solo un pequeño grupo de los muchos autores y contribuyentes que han trabajado en Bootstrap a lo largo de los años. Hay muchas otras [personas que han contribuido](https://github.com/twbs/bootstrap/graphs/contributors) de diversas maneras al proyecto y han ayudado a hacerlo lo que es hoy en día.
 
-[contribuidores](https://github.com/twbs/bootstrap/graphs/contributors)
 
 <a name="item5"></a>
 # 5. Historia
@@ -172,14 +170,16 @@ Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B
 [sourceforge](https://sourceforge.net/projects/bootstrap.mirror/)
 [capterra](https://www.capterra.com/p/232887/Bootstrap/#features)
 
+Otro detalle que nos ha llamado la atención trata sobre los inicios del proyecto Bootstrap, y es que muchos desarrolladores de Twitter comenzaron a contribuir al proyecto como parte de una [hackatón](https://es.wikipedia.org/wiki/Hackmeeting) para el equipo de desarrollo de Twitter. Se renombró de Twitter Blueprint a Bootstrap y se lanzó como proyecto de código abierto el 19 de agosto de 2011. 
+
 <a name="item14"></a>
 # 14. Instalación y uso
 
-[instalar](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
-1. tener nuestro html
-2. añadir el link a js y css
-3. robar de la docu
-4. enjoy
+En la documentación tenemos una [guía](https://getbootstrap.com/docs/5.3/getting-started/introduction/) que nos introduce a cómo usar Bootstrap. Para poder usar la herramienta, no necesitamos descargar ni instalar nada. Únicamente tenemos 3 pasos a seguir:
+
+1. Creamos un fichero _.html_ en nuestro proyecto.
+2. Incluimos el <link> de CSS en <head> y <script> de JavaScript antes del cierre de </body>.
+3. Ahora, es el turno de acudir a la documentación de Bootstrap y coger de allí [componentes](https://getbootstrap.com/docs/5.3/components/buttons/), [layouts](https://getbootstrap.com/docs/5.3/layout/grid/) y diversos [ejemplos](https://getbootstrap.com/docs/5.3/examples/).
 
 <a name="item15"></a>
 # 15. Parte extra
