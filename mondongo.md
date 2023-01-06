@@ -166,11 +166,9 @@ Además, en cuanto al nombre, solo admite la grafía de "Bootstrap", siendo la B
 
 ![image](https://user-images.githubusercontent.com/79216359/210402391-56cdd73a-a4c8-4e95-b786-c5b243ff7f5e.png)
 
-(no te olvides poner hablar de mariconadas de estas)
-[sourceforge](https://sourceforge.net/projects/bootstrap.mirror/)
-[capterra](https://www.capterra.com/p/232887/Bootstrap/#features)
-
 Otro detalle que nos ha llamado la atención trata sobre los inicios del proyecto Bootstrap, y es que muchos desarrolladores de Twitter comenzaron a contribuir al proyecto como parte de una [hackatón](https://es.wikipedia.org/wiki/Hackmeeting) para el equipo de desarrollo de Twitter. Se renombró de Twitter Blueprint a Bootstrap y se lanzó como proyecto de código abierto el 19 de agosto de 2011. 
+
+Además, podemos ver estadísticas y opiniones en [sourceforge](https://sourceforge.net/projects/bootstrap.mirror/) y [capterra](https://www.capterra.com/p/232887/Bootstrap/#features).
 
 <a name="item14"></a>
 # 14. Instalación y uso
