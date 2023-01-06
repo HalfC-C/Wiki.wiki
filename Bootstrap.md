@@ -13,9 +13,8 @@
 * [12. Funcionalidades](#item12)
 * [13. Curiosidades de Bootstrap](#item13)
 * [14. Instalación y uso](#item14)
-* [15. Parte extra](#item15)
-* [16. Conclusión](#item15)
-* [17. Webgrafía](#item16)
+* [15. Conclusión](#item15)
+* [16. Webgrafía](#item16)
 
 
 <a name="item1"></a>
@@ -179,17 +178,8 @@ En la documentación tenemos una [guía](https://getbootstrap.com/docs/5.3/getti
 2. Incluimos el <link> de CSS en <head> y <script> de JavaScript antes del cierre de </body>.
 3. Ahora, es el turno de acudir a la documentación de Bootstrap y coger de allí [componentes](https://getbootstrap.com/docs/5.3/components/buttons/), [layouts](https://getbootstrap.com/docs/5.3/layout/grid/) y diversos [ejemplos](https://getbootstrap.com/docs/5.3/examples/).
 
-<a name="item15"></a>
-# 15. Parte extra
-
-Tema de los datos abiertos
-* La propuesta está guapa porque hay cientos de datos con sentido, reales y abiertos
-* Permite tener sets de datos para estudiar  y trabajar comodamente
-* Apoyo a la comunidad libre
-* Moar paja
-
 <a name="item16"></a>
-# 16. Conclusión
+# 15. Conclusión
 
 Desde nuestra perspectiva, Bootstrap es un proyecto increíblemente valioso y ha tenido un gran impacto en el mundo del diseño y el desarrollo web. Ha proporcionado a los desarrolladores una manera fácil y rápida de crear diseños consistentes y adaptables a diferentes tamaños de pantalla, lo que ha ahorrado mucho tiempo y esfuerzo. Además, la comunidad de desarrolladores y diseñadores que contribuyen al proyecto es muy activa y colaborativa, lo que ha ayudado a mantener Bootstrap actualizado y relevante a lo largo de los años.
 
@@ -207,5 +197,5 @@ Por otro lado, no todo es genial en la herramienta. Pues también tiene algunos 
 
 
 <a name="item17"></a>
-# 17. Webgrafía (enlaces de interés)
+# 16. Webgrafía (enlaces de interés)
 
