@@ -1,3 +1,11 @@
+<h5 align="center">Universitat de Lleida</h3>
+<h1 align="center">Bootstrap</h1>
+<h5 align="center">Ing. Software Libre</h4>
+  <br>
+  <h5 align="center">Sara Serrano & Victor Mateu</h5>
+
+---
+
 # Índice
 * [1. Introducción](#item1)
 * [2. ¿Experiencia previa?](#item2)
