@@ -175,7 +175,7 @@ Además, podemos ver estadísticas y opiniones en [sourceforge](https://sourcefo
 En la documentación tenemos una [guía](https://getbootstrap.com/docs/5.3/getting-started/introduction/) que nos introduce a cómo usar Bootstrap. Para poder usar la herramienta, no necesitamos descargar ni instalar nada. Únicamente tenemos 3 pasos a seguir:
 
 1. Creamos un fichero _.html_ en nuestro proyecto.
-2. Incluimos el <link> de CSS en <head> y <script> de JavaScript antes del cierre de </body>.
+2. Incluimos el <link> de CSS en <head> y script de JavaScript antes del cierre de </body>.
 3. Ahora, es el turno de acudir a la documentación de Bootstrap y coger de allí [componentes](https://getbootstrap.com/docs/5.3/components/buttons/), [layouts](https://getbootstrap.com/docs/5.3/layout/grid/) y diversos [ejemplos](https://getbootstrap.com/docs/5.3/examples/).
 
 <a name="item15"></a>
