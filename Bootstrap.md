@@ -161,20 +161,15 @@ Los lenguajes predominantes, tal y como podemos observar en el repositorio en Gi
 
 Algunas de las principales funcionalidades de Bootstrap incluyen:
 
-* <p align="justify">
-Plantillas de diseño predefinidas: Bootstrap viene con una serie de plantillas de diseño predefinidas que se pueden utilizar para dar forma a la estructura y el diseño de un sitio web o aplicación móvil. Estas plantillas incluyen diseños para encabezados, pie de página, barras de navegación, formularios, botones y mucho más.</p>
+* <p align="justify">Plantillas de diseño predefinidas: Bootstrap viene con una serie de plantillas de diseño predefinidas que se pueden utilizar para dar forma a la estructura y el diseño de un sitio web o aplicación móvil. Estas plantillas incluyen diseños para encabezados, pie de página, barras de navegación, formularios, botones y mucho más.</p>
 
-* <p align="justify">
-Grillas de diseño: Bootstrap utiliza un sistema de grillas para facilitar la creación de diseños responsivos que se adaptan a diferentes tamaños de pantalla. Las grillas de Bootstrap están divididas en filas y columnas, lo que permite colocar elementos en una página de manera organizada y estructurada.</p>
+* <p align="justify">Grillas de diseño: Bootstrap utiliza un sistema de grillas para facilitar la creación de diseños responsivos que se adaptan a diferentes tamaños de pantalla. Las grillas de Bootstrap están divididas en filas y columnas, lo que permite colocar elementos en una página de manera organizada y estructurada.</p>
 
-* <p align="justify">
-Estilos de texto y tipografía: Bootstrap incluye una amplia variedad de estilos de texto y tipografía predefinidos que se pueden utilizar para dar formato al texto en un sitio web o aplicación móvil. Estos estilos incluyen diferentes tamaños y pesos de fuente, colores, alineaciones y mucho más.</p>
+* <p align="justify">Estilos de texto y tipografía: Bootstrap incluye una amplia variedad de estilos de texto y tipografía predefinidos que se pueden utilizar para dar formato al texto en un sitio web o aplicación móvil. Estos estilos incluyen diferentes tamaños y pesos de fuente, colores, alineaciones y mucho más.</p>
 
-* <p align="justify">
-Componentes de interfaz de usuario: Bootstrap incluye una serie de componentes de interfaz de usuario predefinidos, como menús desplegables, modales, carruseles de imágenes y más. Estos componentes se pueden utilizar para crear una interfaz de usuario atractiva y fácil de usar.</p>
+* <p align="justify">Componentes de interfaz de usuario: Bootstrap incluye una serie de componentes de interfaz de usuario predefinidos, como menús desplegables, modales, carruseles de imágenes y más. Estos componentes se pueden utilizar para crear una interfaz de usuario atractiva y fácil de usar.</p>
 
-* <p align="justify">
-Estilos de formulario: Bootstrap incluye una amplia variedad de estilos predefinidos para formularios, como campos de texto, botones, casillas de verificación y mucho más. Estos estilos se pueden utilizar para crear formularios atractivos y fáciles de usar.
+* <p align="justify">Estilos de formulario: Bootstrap incluye una amplia variedad de estilos predefinidos para formularios, como campos de texto, botones, casillas de verificación y mucho más. Estos estilos se pueden utilizar para crear formularios atractivos y fáciles de usar.
 </p>
 
 <a name="item13"></a>
@@ -216,17 +211,13 @@ En cuanto a la organización del proyecto, consideramos que Bootstrap tiene una 
 
 Por otro lado, no todo es genial en la herramienta. Pues también tiene algunos puntos negativos:
 
-* <p align="justify">
-Puede ser demasiado restrictivo: Aunque Bootstrap proporciona una gran cantidad de componentes y estilos predefinidos, esto también puede ser una desventaja. Al utilizar Bootstrap, se puede sentir que se está limitado a utilizar solo lo que está disponible en el marco, en lugar de poder crear algo completamente único y original.</p>
+* <p align="justify">Puede ser demasiado restrictivo: Aunque Bootstrap proporciona una gran cantidad de componentes y estilos predefinidos, esto también puede ser una desventaja. Al utilizar Bootstrap, se puede sentir que se está limitado a utilizar solo lo que está disponible en el marco, en lugar de poder crear algo completamente único y original.</p>
 
-* <p align="justify">
-Puede ser difícil sobresalir de otros sitios web que utilizan Bootstrap: Debido a su popularidad, hay una gran cantidad de sitios web que utilizan Bootstrap. Esto puede hacer que sea difícil sobresalir y crear algo que se destaque visualmente en comparación con otros sitios que utilizan el mismo marco.</p>
+* <p align="justify">Puede ser difícil sobresalir de otros sitios web que utilizan Bootstrap: Debido a su popularidad, hay una gran cantidad de sitios web que utilizan Bootstrap. Esto puede hacer que sea difícil sobresalir y crear algo que se destaque visualmente en comparación con otros sitios que utilizan el mismo marco.</p>
 
-* <p align="justify">
-Puede ser difícil personalizar el diseño: Aunque Bootstrap es personalizable, esto también puede ser una desventaja. Puede requerir un conocimiento profundo de CSS y HTML para personalizar realmente el diseño de un sitio web utilizando Bootstrap. Esto puede ser un obstáculo para algunos desarrolladores que no tienen experiencia en estas áreas.</p>
+* <p align="justify">Puede ser difícil personalizar el diseño: Aunque Bootstrap es personalizable, esto también puede ser una desventaja. Puede requerir un conocimiento profundo de CSS y HTML para personalizar realmente el diseño de un sitio web utilizando Bootstrap. Esto puede ser un obstáculo para algunos desarrolladores que no tienen experiencia en estas áreas.</p>
 
-* <p align="justify">
-Puede ser demasiado pesado: Bootstrap incluye una gran cantidad de archivos CSS y JavaScript, lo que puede hacer que sea difícil implementar y puede afectar el rendimiento de un sitio web. Esto puede ser un problema especialmente si se utilizan solo algunos componentes del marco y no se utiliza todo el conjunto de herramientas.
+* <p align="justify">Puede ser demasiado pesado: Bootstrap incluye una gran cantidad de archivos CSS y JavaScript, lo que puede hacer que sea difícil implementar y puede afectar el rendimiento de un sitio web. Esto puede ser un problema especialmente si se utilizan solo algunos componentes del marco y no se utiliza todo el conjunto de herramientas.
 </p>
 
 <a name="item16"></a>
